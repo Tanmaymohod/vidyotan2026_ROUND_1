@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>💖 VIDYOTAN 2026 | Lovey-Dovey Hunt</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body oncontextmenu="return false;">
+
+    <div class="app-container">
+        <header class="quiz-header">
+            <div class="brand">💌 <span>VIDYOTAN 2026</span></div>
+            <div class="sub-brand">Round 1: The Heartfelt Hunt</div>
+            <div id="timer-box" class="timer">15:00</div>
+        </header>
+
+        <main class="quiz-body">
+            <aside class="side-nav">
+                <h3>Progress Map</h3>
+                <div id="nav-grid" class="nav-grid scroll-area"></div>
+                
+                <div id="warning-zone" class="warning-zone hidden">
+                    <div class="love-chest rumble">
+                        <div class="heart-lock"></div>
+                    </div>
+                    <p>Unlock your heart! Save all answers first.</p>
+                </div>
+
+                <button id="submit-exam-btn" class="main-submit">Send My Answers 🕊️</button>
+            </aside>
+
+            <section class="content-area scroll-area">
+                <div class="mascot-stage">
+                    <div id="mascot" class="love-mascot">
+                        <div class="eyes"></div>
+                        <div class="blush"></div>
+                    </div>
+                </div>
+
+                <div class="q-card" id="q-card">
+                    <div class="q-header">
+                        <span id="diff-tag" class="badge">Difficulty</span>
+                        <span id="q-number">Task 1/20</span>
+                    </div>
+                    <h2 id="question-text">Initializing mission...</h2>
+                    
+                    <div id="options-list" class="options-container"></div>
+
+                    <div class="button-row">
+                        <button id="next-btn" class="btn-secondary">Skip / Next ➔</button>
+                        <button id="save-btn" class="btn-primary">💖 Save Answer</button>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <div id="overlay" class="overlay hidden">
+        <div class="envelope-wrapper">
+            <div class="envelope" id="envelope" onclick="openLetter()">
+                <div class="flap"></div>
+                <div class="letter-content">
+                    <h2>Beautifully Done! 🥟</h2>
+                    <p class="reward">"You just won a plate of momos!"</p>
+                    <div class="score-badge">
+                        <span id="final-score">0</span><small>/20</small>
+                    </div>
+                    <button class="review-btn" onclick="showResults()">Read My Review</button>
+                </div>
+                <div class="seal-heart">❤</div>
+            </div>
+            <p id="click-hint" class="hint-text">A letter for you! Tap the seal to open.</p>
+        </div>
+    </div>
+
+    <div id="result-page" class="result-page hidden">
+        <div class="result-header">
+            <h1>🌸 Hunt Summary Review</h1>
+            <button class="retry-btn" onclick="location.reload()">Restart Hunt</button>
+        </div>
+        <div id="review-list" class="review-grid scroll-area"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
